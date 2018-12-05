@@ -1,6 +1,6 @@
 Syntax in C# : 
 
-```
+```cs
 // from more abstract NumPy object
 var np = new NumPy<int>();
 var list = new int[] { 1, 2, 3 };
@@ -22,7 +22,7 @@ var series3 = series1.Convolve(series2);
 ```
 
 Syntax in Ironpython 
-```
+```python
 # first need to add the NumSharp.Python.dll (at moment need to compile by yourself with dotnet build)
 import clr.AddReferenceToFileAndPath('./NumSharp.Python.dll')
 
