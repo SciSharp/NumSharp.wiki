@@ -1,5 +1,6 @@
-
 <code>NDArray</code> can be sliced using Python slice notation with the slight difference, that the slice definition has to be passed as a string, for syntactical reasons. 
+
+![Reshape and slice illustration](https://henon.files.wordpress.com/2019/05/reshape_and_slice-2.png?w=585&h=333)
 
 A slice is constructed either by  **range notation** <code>["start:stop:step"]</code> or by **index notation** <code>["index"]</code>.
 
@@ -14,6 +15,8 @@ a[":10"]         // return 10 elements from the beginning through index 9 (same 
 The key point to remember is that the **:stop** value represents the first value that is not 
 in the selected slice. So, the difference between stop and start is the number of elements 
 selected (if step is 1, the default).
+
+![Stepping illustration](https://henon.files.wordpress.com/2019/05/repeated_slicing-2.png?w=585&h=333)
 
 There is also the step value, which can be used with any of the above:
 
@@ -54,6 +57,8 @@ empty list instead of an error. Sometimes you would prefer the error, so you hav
 that this may happen.
 
 ### Slicing 2-dimensional arrays
+
+![Slicing illustration](https://henon.files.wordpress.com/2019/05/multiple_views-3.png?w=587&h=334)
 
 The above summary of the slicing notation showed only 1D examples. <code>NDArray</code> can represent and slice 2D, 3D or ND shaped data by allowing a slice definition per dimension separated by comma.
 
