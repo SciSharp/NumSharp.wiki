@@ -110,4 +110,4 @@ var column = matrix[":,1:2"];
 As a result of slicing with range notation above sample gives us <code>row</code> as a 2D matrix of shape (1,5) and <code>column</code> as a matrix of shape (5,1). So you can see, in comparison to the *index notation*, the *range notation* preserves the dimensionality of the view.
 
 
-Further reading: [Slicing in NumSharp](https://henon.wordpress.com/)
+Further reading: [Slicing in NumSharp](https://henon.wordpress.com/2019/05/08/slicing-in-numsharp/)
