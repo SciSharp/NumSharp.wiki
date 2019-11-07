@@ -14,9 +14,9 @@ The source is a 300-lines file, ([see more](https://github.com/SciSharp/NumSharp
 #### Flattening
 When calling ToNDArray and specifiying:
 
-When specifying `flat: true`:  returns NDArray of 1-d of pixels: `R1G1B1R2G2B2 ... RnGnBn` (or with alpha, depends on the bitmap format) where n is the amount of pixels times color range (3 for RGB) in the image.<br>
-When specifying `flat: false`: returns a 4-d NDArray shaped: (1, bmpData.Height, bmpData.Width, byteperpixel)<br><br>
-`byteperpixel` is valued 3 for RGB or 4 for RGBA. depends on `PixelFormat` of the bitmap (you can find out using `format.ToBytesPerPixel` extension).
+When specifying `flat: true`:  returns NDArray of 1-d of pixels: `R1G1B1R2G2B2 ... RnGnBn` (or with alpha, depends on the bitmap format) where n is the amount of pixels times byte_per_pixel in the image.<br>
+When specifying `flat: false`: returns a 4-d NDArray shaped: (1, bmpData.Height, bmpData.Width, byte_per_pixel)<br><br>
+`byte_per_pixel` is valued 3 for RGB and 4 for RGBA. depends on `PixelFormat` of the bitmap (you can find out using `format.ToBytesPerPixel()` extension).
 
 #### Copying
 When specifying `copy: true`, the `Bitmap.LockBits` is called and then copies the data to a new <see cref="NDArray"/> then finally releasing the locked bits.<br>
