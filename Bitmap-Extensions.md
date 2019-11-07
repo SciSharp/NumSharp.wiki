@@ -14,7 +14,7 @@ The source is a 300-lines file, ([see more](https://github.com/SciSharp/NumSharp
 #### Flattening
 When calling ToNDArray and specifiying:
 
-When specifying `flat: true`:  returns NDArray be 1-d of pixels: `R1G1B1R2G2B2 ... RnGnBn` where n is the amount of pixels in the image.<br>
+When specifying `flat: true`:  returns NDArray of 1-d of pixels: `R1G1B1R2G2B2 ... RnGnBn` (or with alpha, depends on the bitmap format) where n is the amount of pixels times color range (3 for RGB) in the image.<br>
 When specifying `flat: false`: returns a 4-d NDArray shaped: (1, bmpData.Height, bmpData.Width, byteperpixel)<br><br>
 `byteperpixel` is valued 3 for RGB or 4 for RGBA. depends on `PixelFormat` of the bitmap (you can find out using `format.ToBytesPerPixel` extension).
 
